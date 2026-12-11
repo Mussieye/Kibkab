@@ -18,7 +18,7 @@ export default function AboutPage() {
         {/* Background image */}
         <div className="absolute inset-0">
           <Image
-            src="/ban.png"
+            src="/newabout.jpg"
             alt="About Maranatha"
             fill
             priority
