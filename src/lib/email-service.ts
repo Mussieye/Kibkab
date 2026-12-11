@@ -114,7 +114,7 @@ export function generateDonationReceiptHTML(donation: DonationRecord & { donatio
   <body>
     <div class="container">
       <div class="header">
-        <div class="logo">🙏 Maranatha Christian Church</div>
+        <div class="logo">🙏 Maranatha Christian Ministry</div>
         <p style="color: #666; margin-top: 5px;">Donation Receipt</p>
       </div>
 
@@ -166,12 +166,12 @@ export function generateDonationReceiptHTML(donation: DonationRecord & { donatio
 
         <p>
           With gratitude and blessings,<br>
-          <strong>Maranatha Christian Church</strong>
+          <strong>Maranatha Christian Ministry</strong>
         </p>
       </div>
 
       <div class="footer">
-        <p>Maranatha Christian Church | Tax ID: [INSERT TAX ID]</p>
+        <p>Maranatha Christian Ministry | Tax ID: [INSERT TAX ID]</p>
         <p>This receipt acknowledges your donation for tax purposes.</p>
         <p style="margin-top: 10px; color: #999;">
           If you did not make this donation, please contact us immediately.
@@ -280,9 +280,9 @@ function getImpactMessage(amountInCents: number): string {
 export async function sendDonationReceipt(donation: DonationRecord): Promise<boolean> {
   return sendEmail({
     to: donation.donorEmail,
-    subject: `Donation Receipt - Maranatha Christian Church #${donation.id.substring(0, 8)}`,
+    subject: `Donation Receipt - Maranatha Christian Ministry #${donation.id.substring(0, 8)}`,
     html: generateDonationReceiptHTML(donation),
-    text: `Thank you for your donation of $${(donation.amount / 100).toFixed(2)} to Maranatha Christian Church.`,
+    text: `Thank you for your donation of $${(donation.amount / 100).toFixed(2)} to Maranatha Christian Ministry.`,
   });
 }
 

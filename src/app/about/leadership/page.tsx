@@ -4,8 +4,8 @@ import { getLeadership } from "@/lib/cms/content";
 export const metadata: Metadata = {
   title: "Our Leadership",
   description:
-    "Meet the pastoral team and church leaders of Maranatha Christian Church.",
-  openGraph: { title: "Leadership | Maranatha Christian Church", url: "/about/leadership" },
+    "Meet the pastoral team and church leaders of Maranatha Christian Ministry.",
+  openGraph: { title: "Leadership | Maranatha Christian Ministry", url: "/about/leadership" },
 };
 
 export default async function LeadershipPage() {

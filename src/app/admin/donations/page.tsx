@@ -13,25 +13,6 @@ export default function DonationsAdminPage() {
   const [filter, setFilter] = useState<'all' | 'completed' | 'pending' | 'failed'>('all');
   const [frequencyFilter, setFrequencyFilter] = useState<'all' | 'one-time' | 'weekly' | 'monthly'>('all');
 
-  if (!isAuthenticated || user?.role !== 'admin') {
-    return (
-      <div className="min-h-screen bg-gradient-to-b from-[#090909] to-black flex items-center justify-center">
-        <div className="text-center">
-          <h1 className="text-3xl font-bold text-gold mb-4">Access Denied</h1>
-          <p className="text-gray-400 mb-6">You must be an administrator to access this page.</p>
-          <a href="/ember-login" className="px-6 py-3 bg-gold text-black rounded-lg hover:bg-gold/90 transition font-medium">
-            Log In
-          </a>
-        </div>
-      </div>
-    );
-  }
-
-  useEffect(() => {
-    fetchDonations();
-    fetchStats();
-  }, [filter, frequencyFilter]);
-
   const fetchDonations = async () => {
     try {
       setLoading(true);
@@ -99,6 +80,25 @@ export default function DonationsAdminPage() {
     };
     return labels[frequency] || frequency;
   };
+
+  useEffect(() => {
+    fetchDonations();
+    fetchStats();
+  }, [filter, frequencyFilter]);
+
+  if (!isAuthenticated || user?.role !== 'admin') {
+    return (
+      <div className="min-h-screen bg-gradient-to-b from-[#090909] to-black flex items-center justify-center">
+        <div className="text-center">
+          <h1 className="text-3xl font-bold text-gold mb-4">Access Denied</h1>
+          <p className="text-gray-400 mb-6">You must be an administrator to access this page.</p>
+          <a href="/ember-login" className="px-6 py-3 bg-gold text-black rounded-lg hover:bg-gold/90 transition font-medium">
+            Log In
+          </a>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-[#090909] to-black p-6">

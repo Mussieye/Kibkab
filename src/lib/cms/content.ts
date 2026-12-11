@@ -67,6 +67,7 @@ function mapStrapiSermon(item: Record<string, unknown>): Sermon {
     mediaUrl: toSafeString(attributes.mediaUrl),
     tags: toSafeStringArray(attributes.tags),
     series: toSafeString(attributes.series) || undefined,
+    description: toSafeString(attributes.description) || undefined,
   };
 }
 

@@ -47,8 +47,8 @@ export function SiteHeader() {
         <Link href="/" className="group flex items-center gap-3">
           <div className="relative h-10 w-10 overflow-hidden rounded-lg ring-1 ring-white/10 transition-all duration-300 group-hover:ring-gold/40">
             <Image
-              src="/Maranatha.png"
-              alt="Maranatha Christian Church"
+              src="/maranatha-logo.png"
+              alt="Maranatha Christian Ministry"
               fill
               className="object-contain"
               priority
@@ -59,7 +59,7 @@ export function SiteHeader() {
               Maranatha
             </p>
             <p className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-neutral-500 leading-none">
-              Christian Church
+              Christian Ministry
             </p>
           </div>
         </Link>

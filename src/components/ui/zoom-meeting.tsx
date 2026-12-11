@@ -138,7 +138,7 @@ export function ZoomMeeting({ meetingId, meetingPassword, isLive, title }: ZoomM
 
         <div className="mt-6 text-center">
           <p className="text-sm text-white/60">
-            Don't have Zoom?{' '}
+            Don&apos;t have Zoom?{' '}
             <a 
               href="https://zoom.us/download" 
               target="_blank" 

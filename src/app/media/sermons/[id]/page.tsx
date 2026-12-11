@@ -48,7 +48,7 @@ export default async function SermonDetailPage({ params }: SermonDetailPageProps
   return (
     <SEOLayout
       seoProps={{
-        title: `${sermon.title} - Sermon - Maranatha Christian Church`,
+        title: `${sermon.title} - Sermon - Maranatha Christian Ministry`,
         description: `Watch "${sermon.title}" by ${sermon.speaker} from ${sermon.date}. Join us for inspiring biblical teaching and worship.`,
         keywords: `${sermon.title}, ${sermon.speaker}, sermon, biblical teaching, Christian church, Maranatha`,
       }}

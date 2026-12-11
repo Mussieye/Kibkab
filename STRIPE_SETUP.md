@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide explains how to set up and configure the Stripe donations system for Maranatha Christian Church website.
+This guide explains how to set up and configure the Stripe donations system for Maranatha Christian Ministry website.
 
 ## Environment Variables
 

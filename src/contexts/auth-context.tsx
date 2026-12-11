@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { createContext, useContext, useEffect, useState, ReactNode } from "react";
 import { User, LoginCredentials, RegisterData, AuthResponse } from "@/lib/auth-config";
 
@@ -241,10 +242,10 @@ export function withAuth<P extends object>(
         <div className="min-h-screen bg-off-white flex items-center justify-center">
           <div className="text-center">
             <h1 className="font-serif text-3xl text-royal-purple mb-4">Access Denied</h1>
-            <p className="text-charcoal/80 mb-6">You don't have permission to access this page.</p>
-            <a href="/" className="px-6 py-3 bg-gold text-royal-purple rounded-lg hover:bg-gold/90 transition-colors font-medium">
+            <p className="text-charcoal/80 mb-6">You don&apos;t have permission to access this page.</p>
+            <Link href="/" className="px-6 py-3 bg-gold text-royal-purple rounded-lg hover:bg-gold/90 transition-colors font-medium">
               Go Home
-            </a>
+            </Link>
           </div>
         </div>
       );

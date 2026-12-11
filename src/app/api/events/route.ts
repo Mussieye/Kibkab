@@ -18,7 +18,7 @@ interface ChurchEvent {
 }
 
 // Mock database - in production, this would be a real database
-let events: ChurchEvent[] = [
+const events: ChurchEvent[] = [
   {
     id: "1",
     title: "Sunday Morning Service",

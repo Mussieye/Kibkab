@@ -166,8 +166,8 @@ export function PrayerRequestForm() {
 
       <div className="mt-8 pt-8 border-t border-charcoal/10">
         <p className="text-sm text-charcoal/70 text-center">
-          "Do not be anxious about anything, but in every situation, by prayer
-          and petition, with thanksgiving, present your requests to God."
+          &ldquo;Do not be anxious about anything, but in every situation, by prayer
+          and petition, with thanksgiving, present your requests to God.&rdquo;
           <br />
           <span className="text-royal-purple font-medium">— Philippians 4:6</span>
         </p>

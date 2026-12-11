@@ -1,4 +1,4 @@
-# Maranatha Christian Church - Launch Checklist
+# Maranatha Christian Ministry - Launch Checklist
 
 ## Pre-Launch Preparation
 

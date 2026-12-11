@@ -224,7 +224,7 @@ export default function ContactPage() {
         <div className="mt-8 overflow-hidden rounded-2xl border border-white/[0.07]">
           <div className="border-b border-white/[0.06] bg-[#111111] px-7 py-5">
             <h2 className="gold-metallic font-serif text-xl font-bold">Our Location</h2>
-            <p className="mt-1 text-sm text-neutral-500">Maranatha Christian Church — Netherlands</p>
+            <p className="mt-1 text-sm text-neutral-500">Maranatha Christian Ministry — Netherlands</p>
           </div>
           <div className="h-80 w-full">
             <iframe
@@ -235,7 +235,7 @@ export default function ContactPage() {
               allowFullScreen
               referrerPolicy="no-referrer-when-downgrade"
               src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d388347.4725487556!2d5.291921!3d52.130632!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2snl!4v1661234567890"
-              title="Maranatha Christian Church - Netherlands"
+              title="Maranatha Christian Ministry - Netherlands"
             />
           </div>
         </div>

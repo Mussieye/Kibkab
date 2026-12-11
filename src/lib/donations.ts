@@ -2,7 +2,7 @@ import { DonationRecord } from './stripe-config';
 
 // In-memory store for donations (would be replaced with a real database)
 // This demonstrates the structure; in production, use a proper DB like Postgres, MongoDB, etc.
-let donationsStore: DonationRecord[] = [];
+const donationsStore: DonationRecord[] = [];
 
 /**
  * Store a donation record

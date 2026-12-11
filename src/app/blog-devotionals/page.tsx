@@ -6,8 +6,8 @@ import { sampleBlogs } from "@/data/sample-blogs";
 export const metadata: Metadata = {
   title: "Blog & Devotionals",
   description:
-    "Spirit-filled devotionals, biblical reflections, and church news from Maranatha Christian Church.",
-  openGraph: { title: "Blog & Devotionals | Maranatha Christian Church", url: "/blog-devotionals" },
+    "Spirit-filled devotionals, biblical reflections, and church news from Maranatha Christian Ministry.",
+  openGraph: { title: "Blog & Devotionals | Maranatha Christian Ministry", url: "/blog-devotionals" },
 };
 
 export default function BlogDevotionalsPage() {

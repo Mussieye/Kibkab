@@ -12,12 +12,12 @@ export interface SEOHeadProps {
 }
 
 const defaultSEO = {
-  title: "Maranatha Christian Church - A Place of Hope & Worship",
-  description: "Join Maranatha Christian Church for inspiring worship, meaningful community, and spiritual growth. Experience God's love through our services, ministries, and outreach programs.",
+  title: "Maranatha Christian Ministry - A Place of Hope & Worship",
+  description: "Join Maranatha Christian Ministry for inspiring worship, meaningful community, and spiritual growth. Experience God's love through our services, ministries, and outreach programs.",
   keywords: "Christian church, worship, Bible study, community, faith, Maranatha, church services, prayer, ministry",
   ogImage: "/og-image.jpg",
   ogType: "website" as const,
-  siteName: "Maranatha Christian Church",
+  siteName: "Maranatha Christian Ministry",
   url: "https://maranatha.church",
 };
 
@@ -42,7 +42,7 @@ export function SEOHead({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: defaultSEO.siteName,
-    description: "A Christian church dedicated to worship, community, and spiritual growth",
+    description: "A Christian ministry dedicated to worship, community, and spiritual growth",
     url: defaultSEO.url,
     logo: `${defaultSEO.url}/logo.svg`,
     image: `${defaultSEO.url}${pageImage}`,
@@ -161,7 +161,7 @@ export function createServiceJsonLd(service: {
     endDate: service.endTime,
     location: {
       "@type": "Place",
-      name: "Maranatha Christian Church",
+      name: "Maranatha Christian Ministry",
       address: {
         "@type": "PostalAddress",
         streetAddress: "123 Church Street",
@@ -173,7 +173,7 @@ export function createServiceJsonLd(service: {
     },
     organizer: {
       "@type": "Organization",
-      name: "Maranatha Christian Church",
+      name: "Maranatha Christian Ministry",
       url: "https://maranatha.church",
     },
   };
@@ -194,11 +194,11 @@ export function createArticleJsonLd(article: {
     image: article.image,
     author: {
       "@type": "Person",
-      name: article.author || "Maranatha Christian Church",
+      name: article.author || "Maranatha Christian Ministry",
     },
     publisher: {
       "@type": "Organization",
-      name: "Maranatha Christian Church",
+      name: "Maranatha Christian Ministry",
       logo: {
         "@type": "ImageObject",
         url: "https://maranatha.church/logo.svg",

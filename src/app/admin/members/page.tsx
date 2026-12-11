@@ -25,7 +25,7 @@ export default function AdminMembersPage() {
   return (
     <SEOLayout
       seoProps={{
-        title: "Member Dashboard - Maranatha Christian Church",
+        title: "Member Dashboard - Maranatha Christian Ministry",
         description: "Admin dashboard for viewing and managing church member registrations and statistics."
       }}
     >

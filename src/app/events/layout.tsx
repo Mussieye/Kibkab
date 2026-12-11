@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Church Events",
   description:
-    "Stay connected with Maranatha Christian Church events — services, community gatherings, conferences, and special occasions.",
+    "Stay connected with Maranatha Christian Ministry events — services, community gatherings, conferences, and special occasions.",
   openGraph: {
-    title: "Events | Maranatha Christian Church",
+    title: "Events | Maranatha Christian Ministry",
     url: "/events",
   },
 };

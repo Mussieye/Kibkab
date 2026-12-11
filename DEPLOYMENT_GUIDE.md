@@ -1,4 +1,4 @@
-# Maranatha Christian Church - Deployment Guide
+# Maranatha Christian Ministry - Deployment Guide
 
 ## Table of Contents
 1. [Project Status](#project-status)
@@ -149,7 +149,7 @@ Vercel provides free SSL certificates for all deployments:
 1. Go to [Google Analytics](https://analytics.google.com)
 2. Sign in with your Google account
 3. Click "Start measuring"
-4. Create account: "Maranatha Christian Church"
+4. Create account: "Maranatha Christian Ministry"
 5. Create property: "Maranatha Church Website"
 6. Choose industry: "Religious Organizations"
 7. Choose business size: "Small business"

@@ -27,7 +27,7 @@ export default function MembershipRegisterPage() {
           <Link href="/" className="mb-6 inline-block">
             <Image
               src="/maranatha-icon.png"
-              alt="Maranatha Church"
+              alt="Maranatha Christian Ministry"
               width={64}
               height={64}
               className="object-contain"
@@ -64,7 +64,7 @@ export default function MembershipRegisterPage() {
         </div>
 
         <p className="mt-8 text-center text-xs text-neutral-800">
-          &copy; {new Date().getFullYear()} Maranatha Christian Church. All rights reserved.
+          &copy; {new Date().getFullYear()} Maranatha Christian Ministry. All rights reserved.
         </p>
       </div>
     </div>

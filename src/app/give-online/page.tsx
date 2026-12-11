@@ -4,8 +4,8 @@ import { DonationForm } from "@/components/ui/donation-form";
 export const metadata: Metadata = {
   title: "Give Online",
   description:
-    "Support Maranatha Christian Church through secure online giving. Your generosity fuels our mission and community.",
-  openGraph: { title: "Give Online | Maranatha Christian Church", url: "/give-online" },
+    "Support Maranatha Christian Ministry through secure online giving. Your generosity fuels our mission and community.",
+  openGraph: { title: "Give Online | Maranatha Christian Ministry", url: "/give-online" },
 };
 import Image from "next/image";
 import Link from "next/link";

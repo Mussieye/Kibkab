@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { User } from '@/lib/auth-config';
 
 // Mock database - in production, this would be a real database
-let members: User[] = [
+const members: User[] = [
   {
     id: '1',
     email: 'admin@maranatha.church',

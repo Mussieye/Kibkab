@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Ministries",
   description:
     "Discover Maranatha's ministries — Youth, Worship, Outreach, Small Groups, and more. Find your place to serve and grow.",
-  openGraph: { title: "Ministries | Maranatha Christian Church", url: "/ministries" },
+  openGraph: { title: "Ministries | Maranatha Christian Ministry", url: "/ministries" },
 };
 import { getMinistries } from "@/lib/cms/content";
 import Image from "next/image";

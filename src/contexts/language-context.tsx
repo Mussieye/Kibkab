@@ -21,7 +21,7 @@ const defaultTranslations: Translations = {
     navGiveOnline: 'Give Online',
 
     // ── Homepage Hero ──
-    heroChurchBadge: 'Maranatha Christian Church',
+    heroChurchBadge: 'Maranatha Christian Ministry',
     heroLine1: 'Where Faith',
     heroLine2: 'Comes Alive',
     heroScripture: '"For where two or three gather in my name, there am I with them."',
@@ -130,7 +130,7 @@ const defaultTranslations: Translations = {
     navGiveOnline: 'Ofrendar',
 
     // ── Homepage Hero ──
-    heroChurchBadge: 'Iglesia Cristiana Maranatha',
+    heroChurchBadge: 'Ministerio Cristiano Maranatha',
     heroLine1: 'Donde la Fe',
     heroLine2: 'Cobra Vida',
     heroScripture: '"Porque donde dos o tres se reúnen en mi nombre, allí estoy yo en medio de ellos."',
@@ -239,7 +239,7 @@ const defaultTranslations: Translations = {
     navGiveOnline: 'Faire un Don',
 
     // ── Homepage Hero ──
-    heroChurchBadge: 'Église Chrétienne Maranatha',
+    heroChurchBadge: 'Ministère Chrétien Maranatha',
     heroLine1: 'Où la Foi',
     heroLine2: 'Prend Vie',
     heroScripture: '"Car là où deux ou trois sont réunis en mon nom, je suis au milieu d\'eux."',
@@ -348,7 +348,7 @@ const defaultTranslations: Translations = {
     navGiveOnline: 'Online Geven',
 
     // ── Homepage Hero ──
-    heroChurchBadge: 'Maranatha Christelijke Kerk',
+    heroChurchBadge: 'Maranatha Christelijke Bediening',
     heroLine1: 'Waar Geloof',
     heroLine2: 'Tot Leven Komt',
     heroScripture: '"Want waar twee of drie in mijn naam bijeen zijn, daar ben ik in hun midden."',
@@ -456,7 +456,7 @@ const defaultTranslations: Translations = {
     navContact: 'ያግኙን',
     navGiveOnline: 'ምጽዋት ስጡ',
 
-    heroChurchBadge: 'ማራናታ ክርስቲያን ቤተ ክርስቲያን',
+    heroChurchBadge: 'ማራናታ ክርስቲያን አገልግሎት',
     heroLine1: 'እምነት',
     heroLine2: 'ሕያው ይሆናል',
     heroScripture: '"ሁለት ወይም ሦስት ሰዎች በስሜ ሲሰበሰቡ፥ ከእነርሱ ጋር ነኝ።"',
@@ -557,7 +557,7 @@ const defaultTranslations: Translations = {
     navContact: 'ተወከሱና',
     navGiveOnline: 'ኦንላይን ሀቡ',
 
-    heroChurchBadge: 'ማራናታ ክርስቲያን ቤተ ክርስቲያን',
+    heroChurchBadge: 'ማራናታ ክርስቲያን አገልግሎት',
     heroLine1: 'እምነት',
     heroLine2: 'ሕያው ዝኾነሉ',
     heroScripture: '"ክልተ ወይ ሰለስተ ሰባት ብስመይ ኣብ ዝእከቡሉ ኣነ ኣብ ማእከሎም ኣለኹ።"',

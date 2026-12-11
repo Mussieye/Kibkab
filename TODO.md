@@ -1,6 +1,6 @@
 STRIPE_SECRET_KEY=sk_test_...
 NEXT_PUBLIC_BASE_URL=http://localhost:3000
-ADMIN_EMAIL=your-email@example.comMaranatha Christian Church — Implementation TODO (Easy → Hard)
+ADMIN_EMAIL=your-email@example.comMaranatha Christian Ministry — Implementation TODO (Easy → Hard)
 🟢 Phase 0 — Project Foundation (Very Easy)
  [x] Create Git repository
  [x] Initialize Next.js project

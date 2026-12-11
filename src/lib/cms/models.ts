@@ -25,6 +25,7 @@ export type Sermon = {
   mediaUrl: string;
   tags: string[];
   series?: string;
+  description?: string;
 };
 
 export type EventItem = {

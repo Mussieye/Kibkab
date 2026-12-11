@@ -3,14 +3,17 @@
 import { useLanguage } from "@/contexts/language-context";
 import { SEOLayout } from "@/components/seo/seo-layout";
 import { GoogleCalendarSync } from "@/components/events/google-calendar-sync-simple";
+import { MonthCalendar } from "@/components/events/month-calendar";
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function EventsPage() {
   const { language } = useLanguage();
   const [googleCalendarEvents, setGoogleCalendarEvents] = useState<any[]>([]);
   const [showCalendarSync, setShowCalendarSync] = useState(false);
   const [activeFilter, setActiveFilter] = useState("All Events");
+  const [selectedDate, setSelectedDate] = useState<string | null>(null);
 
   const handleGoogleCalendarEvents = (events: any[]) => {
     setGoogleCalendarEvents(events);
@@ -20,9 +23,9 @@ export default function EventsPage() {
     {
       id: "1",
       title: language === "en" ? "Sunday Morning Service" : language === "es" ? "Servicio Dominical de la Mañana" : language === "fr" ? "Service du Dimanche Matin" : "Zondagochtendienst",
-      date: "2026-05-04",
-      day: "04",
-      month: "May",
+      date: "2026-12-13",
+      day: "13",
+      month: "Dec",
       time: "10:00 AM",
       location: language === "en" ? "Main Sanctuary" : language === "es" ? "Santuario Principal" : language === "fr" ? "Sanctuaire Principal" : "Hoofdsanctuarium",
       description: language === "en" ? "Join us for uplifting worship, biblical teaching, and fellowship." : language === "es" ? "Únase a nosotros para adoración edificante, enseñanza bíblica y comunión." : language === "fr" ? "Rejoignez-nous pour un culte édifiant, un enseignement biblique et la communion." : "Sluit u aan voor verheffende aanbidding, bijbelse onderwijs en gemeenschap.",
@@ -31,9 +34,9 @@ export default function EventsPage() {
     {
       id: "2",
       title: language === "en" ? "Bible Study: Romans" : language === "es" ? "Estudio Bíblico: Romanos" : language === "fr" ? "Étude Biblique: Romains" : "Bijbelstudie: Romeinen",
-      date: "2026-05-07",
-      day: "07",
-      month: "May",
+      date: "2026-12-16",
+      day: "16",
+      month: "Dec",
       time: "7:00 PM",
       location: language === "en" ? "Fellowship Hall" : language === "es" ? "Salón de Comunión" : language === "fr" ? "Salle de Communion" : "Gemeenschapszaal",
       description: language === "en" ? "Deep dive into Paul's letter to the Romans. All are welcome!" : language === "es" ? "Inmersión profunda en la carta de Pablo a los Romanos. ¡Todos son bienvenidos!" : language === "fr" ? "Plongée profonde dans la lettre de Paul aux Romains. Tous sont les bienvenus!" : "Diepe duik in Paulus' brief aan de Romeinen. Iedereen is welkom!",
@@ -42,9 +45,9 @@ export default function EventsPage() {
     {
       id: "3",
       title: language === "en" ? "Youth Night" : language === "es" ? "Noche de Jóvenes" : language === "fr" ? "Soirée Jeunesse" : "JongerenAvond",
-      date: "2026-05-10",
-      day: "10",
-      month: "May",
+      date: "2026-12-18",
+      day: "18",
+      month: "Dec",
       time: "6:30 PM",
       location: language === "en" ? "Youth Centre" : language === "es" ? "Centro Juvenil" : language === "fr" ? "Centre de Jeunesse" : "Jongerencentrum",
       description: language === "en" ? "A vibrant evening of worship, games, and community for young people." : language === "es" ? "Una noche vibrante de adoración, juegos y comunidad para jóvenes." : language === "fr" ? "Une soirée vibrante de culte, jeux et communauté pour les jeunes." : "Een levendige avond van aanbidding, spellen en gemeenschap voor jongeren.",
@@ -53,9 +56,9 @@ export default function EventsPage() {
     {
       id: "4",
       title: language === "en" ? "Prayer & Fasting" : language === "es" ? "Oración y Ayuno" : language === "fr" ? "Prière et Jeûne" : "Gebed en Vasten",
-      date: "2026-05-14",
-      day: "14",
-      month: "May",
+      date: "2026-12-20",
+      day: "20",
+      month: "Dec",
       time: "6:00 AM",
       location: language === "en" ? "Main Sanctuary" : language === "es" ? "Santuario Principal" : language === "fr" ? "Sanctuaire Principal" : "Hoofdsanctuarium",
       description: language === "en" ? "A corporate morning of prayer and seeking God together." : language === "es" ? "Una mañana corporativa de oración y búsqueda de Dios juntos." : language === "fr" ? "Une matinée corporative de prière et de recherche de Dieu ensemble." : "Een gezamenlijke ochtend van gebed en het zoeken van God.",
@@ -64,9 +67,9 @@ export default function EventsPage() {
     {
       id: "5",
       title: language === "en" ? "Women's Fellowship" : language === "es" ? "Comunión de Mujeres" : language === "fr" ? "Communion des Femmes" : "Vrouwengemeenschap",
-      date: "2026-05-17",
-      day: "17",
-      month: "May",
+      date: "2026-12-21",
+      day: "21",
+      month: "Dec",
       time: "10:00 AM",
       location: language === "en" ? "Conference Room" : language === "es" ? "Sala de Conferencias" : language === "fr" ? "Salle de Conférence" : "Conferentiezaal",
       description: language === "en" ? "Encouragement, prayer, and community for the women of our church." : language === "es" ? "Aliento, oración y comunidad para las mujeres de nuestra iglesia." : language === "fr" ? "Encouragement, prière et communauté pour les femmes de notre église." : "Aanmoediging, gebed en gemeenschap voor de vrouwen van onze kerk.",
@@ -75,9 +78,9 @@ export default function EventsPage() {
     {
       id: "6",
       title: language === "en" ? "Community Outreach" : language === "es" ? "Alcance Comunitario" : language === "fr" ? "Sensibilisation Communautaire" : "Gemeenschapsbereik",
-      date: "2026-05-24",
-      day: "24",
-      month: "May",
+      date: "2027-01-10",
+      day: "10",
+      month: "Jan",
       time: "9:00 AM",
       location: language === "en" ? "City Centre" : language === "es" ? "Centro de la Ciudad" : language === "fr" ? "Centre-Ville" : "Stadscentrum",
       description: language === "en" ? "Serving our city together — food drives, outreach, and sharing God's love." : language === "es" ? "Sirviendo a nuestra ciudad juntos: colectas de alimentos, alcance y compartiendo el amor de Dios." : language === "fr" ? "Servir notre ville ensemble — collectes de nourriture, sensibilisation et partage de l'amour de Dieu." : "Onze stad samen dienen — voedselinzameling, bereik en het delen van Gods liefde.",
@@ -86,13 +89,14 @@ export default function EventsPage() {
   ];
 
   const categories = ["All Events", "Weekly Services", "Bible Study", "Youth", "Prayer", "Fellowship", "Outreach"];
-  const filtered = activeFilter === "All Events" ? events : events.filter(e => e.category === activeFilter);
+  const byDate = selectedDate ? events.filter((event) => event.date === selectedDate) : events;
+  const filtered = activeFilter === "All Events" ? byDate : byDate.filter((event) => event.category === activeFilter);
 
   return (
     <SEOLayout
       seoProps={{
-        title: "Church Events — Maranatha Christian Church",
-        description: "Join us for worship services, Bible studies, youth activities, and community events at Maranatha Christian Church.",
+        title: "Events — Maranatha Christian Ministry",
+        description: "Join us for worship services, Bible studies, youth activities, and community events at Maranatha Christian Ministry.",
         keywords: "church events, worship services, Bible study, youth activities, community outreach",
       }}
     >
@@ -151,6 +155,14 @@ export default function EventsPage() {
         </div>
 
         <div className="mx-auto max-w-6xl px-6 py-16">
+          <div className="mb-12">
+            <MonthCalendar
+              events={events.map((event) => ({ id: event.id, title: event.title, date: event.date }))}
+              selectedDate={selectedDate}
+              onSelectDate={setSelectedDate}
+            />
+          </div>
+
           {/* ── Category Filters ── */}
           <div className="mb-12 flex flex-wrap justify-center gap-2">
             {categories.map((cat) => (
@@ -219,9 +231,12 @@ export default function EventsPage() {
                 </p>
 
                 {/* Register button */}
-                <button className="w-full rounded-xl border border-gold/20 bg-gold/[0.06] py-2.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-gold transition-all duration-200 hover:border-gold/35 hover:bg-gold/[0.12]">
+                <Link
+                  href={`/contact?subject=${encodeURIComponent(`RSVP: ${event.title}`)}`}
+                  className="block w-full rounded-xl border border-gold/20 bg-gold/[0.06] py-2.5 text-center text-[11px] font-semibold uppercase tracking-[0.14em] text-gold transition-colors duration-200 hover:border-gold/35 hover:bg-gold/[0.12] active:scale-[0.98]"
+                >
                   {language === "en" ? "Register" : language === "es" ? "Registrarse" : language === "fr" ? "S'inscrire" : "Inschrijven"}
-                </button>
+                </Link>
               </div>
             ))}
           </div>

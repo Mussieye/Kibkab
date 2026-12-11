@@ -4,11 +4,11 @@ import Link from "next/link";
 import { SEOLayout } from "@/components/seo/seo-layout";
 
 export const metadata: Metadata = {
-  title: "Maranatha Christian Church — Home",
+  title: "Maranatha Christian Ministry — Home",
   description:
-    "Welcome to Maranatha Christian Church. A vibrant community of faith with worship services, sermons, events, and ministries.",
+    "Welcome to Maranatha Christian Ministry. A vibrant community of faith with worship services, sermons, events, and ministries.",
   openGraph: {
-    title: "Maranatha Christian Church",
+    title: "Maranatha Christian Ministry",
     description: "A vibrant community of faith — worship, sermons, and community life.",
     url: "/",
   },
@@ -18,18 +18,18 @@ export default function Home() {
   return (
     <SEOLayout
       seoProps={{
-        title: "Home — Maranatha Christian Church",
+        title: "Home — Maranatha Christian Ministry",
         description:
-          "Experience hope, worship, and community at Maranatha Christian Church. Join us for inspiring services, meaningful connections, and spiritual growth.",
+          "Experience hope, worship, and community at Maranatha Christian Ministry. Join us for inspiring services, meaningful connections, and spiritual growth.",
         keywords:
-          "Christian church, worship services, community, faith, Maranatha church",
+          "Christian ministry, Christian church, worship services, community, faith, Maranatha",
         jsonLd: [
           {
             "@context": "https://schema.org",
             "@type": "PlaceOfWorship",
-            name: "Maranatha Christian Church",
+            name: "Maranatha Christian Ministry",
             description:
-              "A Christian church dedicated to worship, community, and spiritual growth",
+              "A Christian ministry dedicated to worship, community, and spiritual growth",
             url: "https://maranatha.church",
           },
         ],
@@ -116,7 +116,7 @@ export default function Home() {
           <div className="hero-badge relative mb-8 inline-flex self-start items-center gap-3 rounded-full border border-gold/22 bg-black/40 px-5 py-2 backdrop-blur-sm">
             <span className="block h-px w-6 bg-gold/45" />
             <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-gold/85">
-              Maranatha Christian Church · Netherlands
+              Maranatha Christian Ministry
             </span>
             <span className="block h-px w-6 bg-gold/45" />
           </div>

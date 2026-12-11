@@ -28,7 +28,7 @@ export async function POST(request: NextRequest) {
             ? {
                 currency: "usd",
                 product_data: {
-                  name: `${donationType ? donationType.replace('_', ' ').charAt(0).toUpperCase() + donationType.replace('_', ' ').slice(1) : 'General'} Donation to Maranatha Christian Church`,
+                  name: `${donationType ? donationType.replace('_', ' ').charAt(0).toUpperCase() + donationType.replace('_', ' ').slice(1) : 'General'} Donation to Maranatha Christian Ministry`,
                   description: frequency === "one-time" 
                     ? `One-time ${donationType ? donationType.replace('_', ' ') : 'general'} donation` 
                     : `${frequency.charAt(0).toUpperCase() + frequency.slice(1)} ${donationType ? donationType.replace('_', ' ') : 'general'} donation`,
@@ -39,7 +39,7 @@ export async function POST(request: NextRequest) {
             : {
                 currency: "usd",
                 product_data: {
-                  name: "Recurring Donation to Maranatha Christian Church",
+                  name: "Recurring Donation to Maranatha Christian Ministry",
                   description: `${frequency.charAt(0).toUpperCase() + frequency.slice(1)} donation`,
                   images: ["https://your-church-logo-url.com/logo.png"],
                 },
@@ -61,7 +61,7 @@ export async function POST(request: NextRequest) {
         donor_phone: donorInfo.phone || "",
         frequency: frequency,
         donation_type: donationType || "general",
-        church: "Maranatha Christian Church",
+        church: "Maranatha Christian Ministry",
       },
 
       success_url: `${process.env.NEXT_PUBLIC_BASE_URL}/offering/success?session_id={CHECKOUT_SESSION_ID}`,

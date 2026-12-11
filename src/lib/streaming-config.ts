@@ -33,7 +33,7 @@ export const defaultStreamingConfig: StreamingConfig = {
   youtube: {
     channelId: process.env.NEXT_PUBLIC_YOUTUBE_CHANNEL_ID || "YOUR_CHANNEL_ID",
     apiKey: process.env.YOUTUBE_API_KEY,
-    defaultTitle: "Maranatha Christian Church Live Service",
+    defaultTitle: "Maranatha Christian Ministry Live Service",
     defaultDescription: "Join us for live worship and teaching",
   },
   zoom: {

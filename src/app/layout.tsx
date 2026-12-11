@@ -27,13 +27,13 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://maranathachristianchurch.org"),
   title: {
-    default: "Maranatha Christian Church",
-    template: "%s | Maranatha Christian Church",
+    default: "Maranatha Christian Ministry",
+    template: "%s | Maranatha Christian Ministry",
   },
   description:
-    "Maranatha Christian Church — a vibrant community of faith in the Netherlands. Discover sermons, events, ministries, live worship, and more.",
+    "Maranatha Christian Ministry — a vibrant community of faith in the Netherlands. Discover sermons, events, ministries, live worship, and more.",
   keywords: [
-    "Maranatha Christian Church",
+    "Maranatha Christian Ministry",
     "church Netherlands",
     "sermons",
     "church events",
@@ -42,30 +42,30 @@ export const metadata: Metadata = {
     "live stream church",
     "online giving",
   ],
-  authors: [{ name: "Maranatha Christian Church" }],
-  creator: "Maranatha Christian Church",
+  authors: [{ name: "Maranatha Christian Ministry" }],
+  creator: "Maranatha Christian Ministry",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://maranathachristianchurch.org",
-    siteName: "Maranatha Christian Church",
-    title: "Maranatha Christian Church",
+    siteName: "Maranatha Christian Ministry",
+    title: "Maranatha Christian Ministry",
     description:
       "A vibrant community of faith. Sermons, events, ministries, and live worship — anytime, anywhere.",
     images: [
       {
-        url: "/Maranatha.png",
+        url: "/maranatha-logo.png",
         width: 1024,
         height: 1024,
-        alt: "Maranatha Christian Church",
+        alt: "Maranatha Christian Ministry",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maranatha Christian Church",
+    title: "Maranatha Christian Ministry",
     description: "A vibrant community of faith. Sermons, events, ministries, and live worship.",
-    images: ["/Maranatha.png"],
+    images: ["/maranatha-logo.png"],
   },
   robots: {
     index: true,
@@ -73,17 +73,17 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
   icons: {
-    icon: "/Maranatha.png",
-    apple: "/Maranatha.png",
+    icon: "/maranatha-logo.png",
+    apple: "/maranatha-logo.png",
   },
 };
 
 const churchJsonLd = {
   "@context": "https://schema.org",
   "@type": "Church",
-  name: "Maranatha Christian Church",
+  name: "Maranatha Christian Ministry",
   url: "https://maranathachristianchurch.org",
-  logo: "https://maranathachristianchurch.org/Maranatha.png",
+  logo: "https://maranathachristianchurch.org/maranatha-logo.png",
   description: "A vibrant community of faith in the Netherlands.",
   telephone: "+33759495540",
   email: "maranatachurch1983@gmail.com",

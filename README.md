@@ -1,6 +1,6 @@
-## Maranatha Christian Church Website
+## Maranatha Christian Ministry Website
 
-Next.js + Tailwind project for the Maranatha Christian Church website.
+Next.js + Tailwind project for the Maranatha Christian Ministry website.
 
 ## Development
 

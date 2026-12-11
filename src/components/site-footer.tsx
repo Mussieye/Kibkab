@@ -57,8 +57,8 @@ export function SiteFooter() {
             <Link href="/" className="mb-5 flex items-center gap-3">
               <div className="relative h-10 w-10 overflow-hidden rounded-lg ring-1 ring-white/10">
                 <Image
-                  src="/Maranatha.png"
-                  alt="Maranatha Christian Church"
+                  src="/maranatha-logo.png"
+                  alt="Maranatha Christian Ministry"
                   fill
                   className="object-contain"
                 />
@@ -66,7 +66,7 @@ export function SiteFooter() {
               <div className="leading-none">
                 <p className="gold-metallic font-serif text-[13px] font-semibold">Maranatha</p>
                 <p className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-neutral-600">
-                  Christian Church
+                  Christian Ministry
                 </p>
               </div>
             </Link>
@@ -206,7 +206,7 @@ export function SiteFooter() {
       <div className="border-t border-white/[0.04] bg-black/30">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-5 sm:flex-row lg:px-10">
           <p className="text-[11px] text-neutral-700">
-            &copy; {new Date().getFullYear()} Maranatha Christian Church. All rights reserved.
+            &copy; {new Date().getFullYear()} Maranatha Christian Ministry. All rights reserved.
           </p>
           <div className="flex items-center gap-5">
             <Link href="/contact"      className="text-[11px] text-neutral-700 transition-colors hover:text-neutral-400">Contact</Link>

@@ -1,4 +1,4 @@
-# Maranatha Christian Church — Admin Guide
+# Maranatha Christian Ministry — Admin Guide
 
 ## Quick Reference
 

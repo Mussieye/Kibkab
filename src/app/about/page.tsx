@@ -5,8 +5,8 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Maranatha Christian Church — our mission, vision, core values, and the story of our community.",
-  openGraph: { title: "About Us | Maranatha Christian Church", url: "/about" },
+    "Learn about Maranatha Christian Ministry — our mission, vision, core values, and the story of our community.",
+  openGraph: { title: "About Us | Maranatha Christian Ministry", url: "/about" },
 };
 
 export default function AboutPage() {
@@ -40,7 +40,7 @@ export default function AboutPage() {
           </div>
 
           <h1 className="gold-metallic mb-5 font-serif text-5xl font-bold leading-tight lg:text-6xl xl:text-7xl">
-            Maranatha Christian Church
+            Maranatha Christian Ministry
           </h1>
 
           <div className="mb-7 flex items-center justify-center gap-4">
@@ -96,7 +96,7 @@ export default function AboutPage() {
             </h2>
             <p className="mb-5 text-base leading-relaxed text-neutral-400">
               Founded on the unshakeable truth of God&rsquo;s Word, Maranatha Christian
-              Church exists to exalt Jesus Christ, equip His people, and extend
+              Ministry exists to exalt Jesus Christ, equip His people, and extend
               His kingdom in our generation.
             </p>
             <p className="mb-8 text-base leading-relaxed text-neutral-500">

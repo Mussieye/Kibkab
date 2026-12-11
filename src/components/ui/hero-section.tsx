@@ -63,10 +63,10 @@ export function HeroSection() {
               key={i}
               className="absolute w-2 h-2 bg-gold/30 rounded-full animate-float"
               style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                animationDelay: `${Math.random() * 3}s`,
-                animationDuration: `${3 + Math.random() * 2}s`
+                left: `${(i * 37 + 11) % 100}%`,
+                top: `${(i * 53 + 17) % 100}%`,
+                animationDelay: `${(i * 0.7) % 3}s`,
+                animationDuration: `${3 + (i % 3)}s`
               }}
             ></div>
           ))}
@@ -77,7 +77,7 @@ export function HeroSection() {
           <h1 className="mb-4 font-serif text-6xl md:text-8xl font-black text-white leading-tight animate-fade-in-down text-ultra-bold text-gradient-animate text-center" style={{animationDelay: "0.2s"}}>
             Maranatha
             <span className="block text-5xl md:text-7xl text-gold animate-fade-in-up text-bold-animate" style={{animationDelay: "0.4s"}}>
-              Christian Church
+              Christian Ministry
             </span>
           </h1>
           

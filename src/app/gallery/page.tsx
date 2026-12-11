@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { getGalleryAlbums } from "@/lib/cms/content";
 
 export const metadata: Metadata = {
   title: "Photo Gallery",
   description:
-    "A visual look at the life of Maranatha Christian Church — worship services, events, ministries, and community moments.",
-  openGraph: { title: "Gallery | Maranatha Christian Church", url: "/gallery" },
+    "A visual look at the life of Maranatha Christian Ministry — worship services, events, ministries, and community moments.",
+  openGraph: { title: "Gallery | Maranatha Christian Ministry", url: "/gallery" },
 };
 
 export default async function GalleryPage() {
@@ -42,10 +43,16 @@ export default async function GalleryPage() {
               href={`/gallery/${album.slug}`}
               className="group rounded-2xl border border-white/[0.07] bg-[#111111] p-6 transition-all duration-300 hover:border-gold/20 hover:bg-[#141414]"
             >
-              <div className="mb-4 flex h-40 items-center justify-center rounded-xl border border-white/[0.05] bg-[#0d0d0d]">
-                <svg className="h-10 w-10 text-neutral-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
+              <div className="relative mb-4 h-40 overflow-hidden rounded-xl border border-white/[0.05] bg-[#0d0d0d]">
+                {album.imageUrls[0] ? (
+                  <Image
+                    src={album.imageUrls[0]}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                    className="object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+                  />
+                ) : null}
               </div>
               <h2 className="mb-2 font-serif text-xl font-semibold text-neutral-100 group-hover:text-gold transition-colors duration-200">
                 {album.title}

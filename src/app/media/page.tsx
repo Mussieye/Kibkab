@@ -5,8 +5,8 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Media",
   description:
-    "Sermons, live worship streams, and spirit-filled content from Maranatha Christian Church — anytime, anywhere.",
-  openGraph: { title: "Media | Maranatha Christian Church", url: "/media" },
+    "Sermons, live worship streams, and spirit-filled content from Maranatha Christian Ministry — anytime, anywhere.",
+  openGraph: { title: "Media | Maranatha Christian Ministry", url: "/media" },
 };
 
 export default function MediaPage() {

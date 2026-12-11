@@ -217,7 +217,7 @@ export default function DonationSuccessPage() {
               <div>
                 <h3 className="font-semibold text-white mb-2">Global Mission</h3>
                 <p className="text-sm text-gray-300">
-                  Extending God's kingdom around the world
+                  Extending God&apos;s kingdom around the world
                 </p>
               </div>
             </div>

@@ -212,10 +212,10 @@ function DonationSuccessContent() {
              language === 'nl' ? 'Belasting Aftrek Informatie' : ''}
           </h3>
           <p className="text-charcoal/80 mb-3">
-            {language === 'en' ? 'A tax receipt has been sent to your email address. Maranatha Christian Church is a registered 501(c)(3) non-profit organization, and your donation is tax-deductible to the extent allowed by law.' :
-             language === 'es' ? 'Un recibo de impuestos ha sido enviado a tu dirección de correo. Maranatha Christian Church es una organización sin fines de lucro registrada 501(c)(3), y tu donación es deducible de impuestos según lo permita la ley.' :
-             language === 'fr' ? 'Un reçu fiscal a été envoyé à votre adresse email. Maranatha Christian Church est une organisation à but non lucratif enregistrée 501(c)(3), et votre don est déductible d\'impôts dans la limite permise par la loi.' :
-             language === 'nl' ? 'Een belastingaftrek is naar uw e-mailadres gestuurd. Maranatha Christian Church is een geregistreerde 501(c)(3) non-profitorganisatie, en uw donatie is belastingaftrekbaar voor zover de wet dit toestaat.' : ''}
+            {language === 'en' ? 'A tax receipt has been sent to your email address. Maranatha Christian Ministry is a registered 501(c)(3) non-profit organization, and your donation is tax-deductible to the extent allowed by law.' :
+             language === 'es' ? 'Un recibo de impuestos ha sido enviado a tu dirección de correo. Maranatha Christian Ministry es una organización sin fines de lucro registrada 501(c)(3), y tu donación es deducible de impuestos según lo permita la ley.' :
+             language === 'fr' ? 'Un reçu fiscal a été envoyé à votre adresse email. Maranatha Christian Ministry est une organisation à but non lucratif enregistrée 501(c)(3), et votre don est déductible d\'impôts dans la limite permise par la loi.' :
+             language === 'nl' ? 'Een belastingaftrek is naar uw e-mailadres gestuurd. Maranatha Christian Ministry is een geregistreerde 501(c)(3) non-profitorganisatie, en uw donatie is belastingaftrekbaar voor zover de wet dit toestaat.' : ''}
           </p>
           <p className="text-sm text-charcoal/60">
             {language === 'en' ? 'Tax ID: 12-3456789 | Please keep this receipt for your records.' :

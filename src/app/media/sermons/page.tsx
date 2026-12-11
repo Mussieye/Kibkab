@@ -12,55 +12,63 @@ function SermonsPageContent() {
   const [showUploadForm, setShowUploadForm] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedSpeaker, setSelectedSpeaker] = useState("all");
+  const [selectedSeries, setSelectedSeries] = useState("all");
+  const [selectedYear, setSelectedYear] = useState("all");
 
   const mockSermons = [
     {
       id: "1",
       title: language === "en" ? "Finding Hope in Difficult Times" : language === "es" ? "Encontrando Esperanza en Tiempos Difíciles" : language === "fr" ? "Trouver l'Espoir dans les Temps Difficiles" : "Hoop Vinden in Moeilijke Tijden",
       speaker: "Pastor Michael Johnson",
-      date: "2024-01-21",
+      date: "2026-11-22",
+      series: "Hope in Christ",
       tags: ["hope", "faith", "encouragement"],
-      media: { videoUrl: "/videos/sermons/2024/01-21-finding-hope.mp4", thumbnailUrl: "/images/sermons/thumbnail.jpg", photoUrls: [] },
+      media: { thumbnailUrl: "/worship1.png", photoUrls: ["/worship.png"] },
     },
     {
       id: "2",
       title: language === "en" ? "The Transforming Power of Grace" : language === "es" ? "El Poder Transformador de la Gracia" : language === "fr" ? "Le Pouvoir Transformateur de la Grâce" : "De Transformerende Kracht van Genade",
       speaker: "Pastor Sarah Williams",
-      date: "2024-01-14",
+      date: "2026-11-15",
+      series: "Grace",
       tags: ["grace", "transformation", "redemption"],
-      media: { videoUrl: "/videos/sermons/2024/01-14-transforming-grace.mp4", thumbnailUrl: "/images/sermons/thumbnail.jpg", photoUrls: [] },
+      media: { thumbnailUrl: "/ban.png", photoUrls: ["/walk.png"] },
     },
     {
       id: "3",
       title: language === "en" ? "Walking in Divine Purpose" : language === "es" ? "Caminando en Propósito Divino" : language === "fr" ? "Marcher selon le Divin Dessein" : "Lopen in Goddelijk Doel",
       speaker: "Pastor David Chen",
-      date: "2024-01-07",
+      date: "2026-11-08",
+      series: "Called",
       tags: ["purpose", "calling", "direction"],
-      media: { videoUrl: "/videos/sermons/2024/01-07-divine-purpose.mp4", thumbnailUrl: "/images/sermons/thumbnail.jpg", photoUrls: [] },
+      media: { thumbnailUrl: "/walk.png", photoUrls: ["/event.png"] },
     },
     {
       id: "4",
       title: language === "en" ? "Building Strong Foundations" : language === "es" ? "Construyendo Fundamentos Fuertes" : language === "fr" ? "Construire des Fondations Solides" : "Sterke Funderingen Bouwen",
       speaker: "Pastor Emily Rodriguez",
-      date: "2023-12-31",
+      date: "2026-10-25",
+      series: "Foundations",
       tags: ["foundation", "building", "community"],
-      media: { videoUrl: "/videos/sermons/2023/12-31-strong-foundations.mp4", thumbnailUrl: "/images/sermons/thumbnail.jpg", photoUrls: [] },
+      media: { thumbnailUrl: "/event.png", photoUrls: ["/new.png"] },
     },
     {
       id: "5",
       title: language === "en" ? "The Joy of Serving Others" : language === "es" ? "La Alegría de Servir a Otros" : language === "fr" ? "La Joie de Servir les Autres" : "De Vreugde van het Dienen aan Anderen",
       speaker: "Pastor James Thompson",
-      date: "2023-12-24",
+      date: "2026-10-18",
+      series: "Sent",
       tags: ["service", "joy", "ministry"],
-      media: { videoUrl: "/videos/sermons/2023/12-24-joy-of-serving.mp4", thumbnailUrl: "/images/sermons/thumbnail.jpg", photoUrls: [] },
+      media: { thumbnailUrl: "/Follow.png", photoUrls: ["/worship1.png"] },
     },
     {
       id: "6",
       title: language === "en" ? "Peace in the Storm" : language === "es" ? "Paz en la Tormenta" : language === "fr" ? "La Paix dans la Tempête" : "Vrede in de Storm",
       speaker: "Pastor Rachel Kim",
-      date: "2023-12-17",
+      date: "2026-10-11",
+      series: "Hope in Christ",
       tags: ["peace", "trials", "trust"],
-      media: { videoUrl: "/videos/sermons/2023/12-17-peace-storm.mp4", thumbnailUrl: "/images/sermons/thumbnail.jpg", photoUrls: [] },
+      media: { thumbnailUrl: "/new.png", photoUrls: ["/ban.png"] },
     },
   ];
 
@@ -192,8 +200,8 @@ export default function SermonsPage() {
   return (
     <SEOLayout
       seoProps={{
-        title: "Sermon Archive — Maranatha Christian Church",
-        description: "Watch and listen to powerful biblical sermons from Maranatha Christian Church.",
+        title: "Sermon Archive — Maranatha Christian Ministry",
+        description: "Watch and listen to powerful biblical sermons from Maranatha Christian Ministry.",
         keywords: "sermons, biblical teaching, church messages, Christian preaching, sermon archive",
         canonical: "/media/sermons",
         jsonLd: [
@@ -201,7 +209,7 @@ export default function SermonsPage() {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             name: "Sermon Archive",
-            description: "Collection of biblical sermons and teachings from Maranatha Christian Church",
+            description: "Collection of biblical sermons and teachings from Maranatha Christian Ministry",
             url: "https://maranatha.church/media/sermons",
           },
         ],

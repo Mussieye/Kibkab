@@ -1,7 +1,7 @@
-Software Specification: Maranatha Christian Church Website
+Software Specification: Maranatha Christian Ministry Website
 🟣 1. Project Overview
 
-Project Name: Maranatha Christian Church Website
+Project Name: Maranatha Christian Ministry Website
 Purpose: Provide an elegant, reverent, modern & royal-themed church website that serves both new visitors and existing members with rich multimedia, community features, and donation support.
 
 Primary Objectives:
@@ -13,7 +13,7 @@ Support member engagement via newsletter signup and Ember login.
 
 Target Users:
 
-New visitors exploring Maranatha Christian Church
+New visitors exploring Maranatha Christian Ministry
 Members seeking resources and updates
 Donors and supporters
 Ministry leaders managing content

@@ -96,7 +96,7 @@ PRAYER_MEETING_ZOOM_PASSWORD=your_prayer_password
    - Choose "JWT" app type
    - Fill in app information:
      - App Name: "Maranatha Church Streaming"
-     - Company Name: "Maranatha Christian Church"
+     - Company Name: "Maranatha Christian Ministry"
      - Developer Name: Your name
      - Email: Your email
 

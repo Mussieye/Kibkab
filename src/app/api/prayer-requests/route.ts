@@ -109,7 +109,7 @@ async function sendEmailNotification(prayerRequest: PrayerRequest) {
   // For now, we'll just log the notification
   const emailContent = {
     to: adminEmail,
-    subject: "New Prayer Request - Maranatha Christian Church",
+    subject: "New Prayer Request - Maranatha Christian Ministry",
     html: `
       <h2>New Prayer Request Received</h2>
       <p><strong>Date:</strong> ${new Date(prayerRequest.date).toLocaleString()}</p>
@@ -120,7 +120,7 @@ async function sendEmailNotification(prayerRequest: PrayerRequest) {
         ${prayerRequest.request.replace(/\n/g, "<br>")}
       </div>
       <p style="margin-top: 20px; font-size: 12px; color: #666;">
-        This is an automated notification from the Maranatha Christian Church website.
+        This is an automated notification from the Maranatha Christian Ministry website.
       </p>
     `,
   };

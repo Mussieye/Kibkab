@@ -60,10 +60,10 @@ export function GlobalSearch() {
       title: language === 'en' ? "About Us" :
              language === 'es' ? "Acerca de Nosotros" :
              language === 'fr' ? "À Propos de Nous" : "Over Ons",
-      description: language === 'en' ? "Learn more about Maranatha Christian Church, our beliefs, and our mission." :
-                   language === 'es' ? "Conozca más sobre la Iglesia Cristiana Maranatha, nuestras creencias y nuestra misión." :
-                   language === 'fr' ? "En savoir plus sur l'Église Chrétienne Maranatha, nos croyances et notre mission." :
-                   language === 'nl' ? "Leer meer over de Maranatha Christelijke Kerk, onze overtuigingen en onze missie." : "",
+      description: language === 'en' ? "Learn more about Maranatha Christian Ministry, our beliefs, and our mission." :
+                   language === 'es' ? "Conozca más sobre el Ministerio Cristiano Maranatha, nuestras creencias y nuestra misión." :
+                   language === 'fr' ? "En savoir plus sur le Ministère Chrétien Maranatha, nos croyances et notre mission." :
+                   language === 'nl' ? "Leer meer over de Maranatha Christelijke Bediening, onze overtuigingen en onze missie." : "",
       url: "/about",
       category: "page"
     }

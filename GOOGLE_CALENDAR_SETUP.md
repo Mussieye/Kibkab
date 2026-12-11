@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide explains how to set up Google Calendar synchronization for the Maranatha Christian Church website. This feature allows automatic syncing of church events from Google Calendar to the website.
+This guide explains how to set up Google Calendar synchronization for the Maranatha Christian Ministry website. This feature allows automatic syncing of church events from Google Calendar to the website.
 
 ## Prerequisites
 

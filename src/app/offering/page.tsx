@@ -162,7 +162,7 @@ export default function DonationPage() {
                  language === 'nl' ? 'Maak een directe overdracht naar onze kerkrekening.' : ''}
               </p>
               <div className="bg-royal-purple/5 rounded-lg p-4 text-sm">
-                <p className="font-mono">Bank: Maranatha Christian Church</p>
+                <p className="font-mono">Bank: Maranatha Christian Ministry</p>
                 <p className="font-mono">Account: 1234-5678-9012</p>
                 <p className="font-mano">Routing: 021000021</p>
               </div>
